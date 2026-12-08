@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Basic and premium comments section UI built with HTML, CSS and JavaScript.">
+<title>Comments Section UI Upgrade</title><link rel="stylesheet" href="css/styles.css"></head>
+<body><main class="page">
+<header class="hero"><h1>COMMENTS SECTION<br>UI UPGRADE</h1><p>HTML | CSS | JS</p></header>
+<section class="section"><h2>BASIC COMMENTS UI</h2>
+<div class="basic-card">
+<div class="card-head"><b>Comments</b><span class="count" id="basic-count">2</span><span class="muted push">Comments</span></div>
+<div id="basic-list" class="basic-list">
+<article class="basic-comment"><div class="avatar avatar-v">V</div><div><b>Veronica <small>· 2h ago</small></b><p>This is really helpful. Thanks for sharing.</p><div class="actions"><button data-like="basic-v">♡ <span id="basic-v-likes">255</span></button><button>↩ Reply</button></div></div></article>
+<article class="basic-comment"><div class="avatar avatar-a">A</div><div><b>Andrew <small>· 1h ago</small></b><p>Great work! I love the design.</p><div class="actions"><button data-like="basic-a">♡ <span id="basic-a-likes">18</span></button><button>↩ Reply</button></div></div></article>
+</div>
+<form class="comment-form basic-form" data-form="basic"><div class="avatar guest">♟</div><input name="comment" placeholder="Write a comment..." required maxlength="300"><button class="send" aria-label="Post comment">➤</button></form>
+</div></section>
+<section class="section premium-section"><h2>PREMIUM COMMENTS UI</h2>
+<div class="premium-card">
+<div class="card-head"><b>Comments <span class="count" id="premium-count">2</span></b><select id="sort"><option value="recent">Most Recent⌄</option><option value="oldest">Oldest First</option></select></div>
+<div class="timeline" id="premium-list">
+<article class="premium-comment"><div class="avatar avatar-v">V</div><div class="comment-bubble"><div class="comment-meta"><b>Veronica <span class="verified">✓</span></b><small>2h ago</small><button class="more" aria-label="More options">···</button></div><p>This is really helpful. Thanks for sharing.</p><div class="actions"><button data-like="premium-v">♥ <span id="premium-v-likes">255</span></button><button>↩ Reply</button></div></div></article>
+<article class="premium-comment reply"><div class="avatar avatar-a">A</div><div class="comment-bubble"><div class="comment-meta"><b>Andrew <span class="verified">✓</span></b><small>1h ago</small><button class="more" aria-label="More options">···</button></div><p>Great work! I love the design.</p><div class="actions"><button data-like="premium-a">♥ <span id="premium-a-likes">18</span></button><button>↩ Reply</button></div></div></article>
+</div>
+<form class="comment-form premium-form" data-form="premium"><div class="avatar guest">♟</div><input name="comment" placeholder="Write a comment..." required maxlength="300"><button class="attach" type="button" aria-label="Attach image">▧</button><button class="send" aria-label="Post comment">➤</button></form>
+</div></section>
+<footer>Responsive comment components · Vanilla HTML, CSS & JavaScript</footer>
+</main><script src="js/app.js"></script></body></html>
